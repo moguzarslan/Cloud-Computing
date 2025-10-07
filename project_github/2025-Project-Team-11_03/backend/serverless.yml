@@ -1,0 +1,47 @@
+service: travel-recommendations-api
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: python3.9
+  region: us-east-1
+  stage: dev
+  environment:
+    DYNAMODB_TABLE: ${self:service}-${self:provider.stage}
+    AMADEUS_CLIENT_ID: ${env:AMADEUS_CLIENT_ID}
+    AMADEUS_CLIENT_SECRET: ${env:AMADEUS_CLIENT_SECRET}
+    TICKETMASTER_API_KEY: ${env:TICKETMASTER_API_KEY}
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - dynamodb:Query
+            - dynamodb:Scan
+            - dynamodb:GetItem
+            - dynamodb:PutItem
+            - dynamodb:UpdateItem
+            - dynamodb:DeleteItem
+          Resource: "arn:aws:dynamodb:${self:provider.region}:*:table/${self:provider.environment.DYNAMODB_TABLE}"
+
+functions:
+  api:
+    handler: app.handler
+    events:
+      - http:
+          path: /recommendations
+          method: post
+          cors: true
+    environment:
+      CORS_ORIGIN: ${env:FRONTEND_URL}
+
+plugins:
+  - serverless-python-requirements
+
+custom:
+  pythonRequirements:
+    dockerizePip: true
+    layer:
+      name: python-deps
+      description: Python dependencies 

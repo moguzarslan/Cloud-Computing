@@ -1,0 +1,495 @@
+{
+    "Labels": [
+        {
+            "Name": "Indoors",
+            "Confidence": 99.99234771728516,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Home and Indoors"
+                }
+            ]
+        },
+        {
+            "Name": "Music",
+            "Confidence": 99.9683837890625,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Performing Arts"
+                }
+            ]
+        },
+        {
+            "Name": "Musical Instrument",
+            "Confidence": 99.9683837890625,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Hobbies and Interests"
+                }
+            ]
+        },
+        {
+            "Name": "Musician",
+            "Confidence": 99.9683837890625,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Leisure Activities"
+                },
+                {
+                    "Name": "Music"
+                },
+                {
+                    "Name": "Musical Instrument"
+                },
+                {
+                    "Name": "Performer"
+                },
+                {
+                    "Name": "Person"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Profession"
+                }
+            ]
+        },
+        {
+            "Name": "Orchestra",
+            "Confidence": 99.9683837890625,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Indoors"
+                },
+                {
+                    "Name": "Leisure Activities"
+                },
+                {
+                    "Name": "Music"
+                },
+                {
+                    "Name": "Musical Instrument"
+                },
+                {
+                    "Name": "Musician"
+                },
+                {
+                    "Name": "Performer"
+                },
+                {
+                    "Name": "Person"
+                },
+                {
+                    "Name": "Room"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Performing Arts"
+                }
+            ]
+        },
+        {
+            "Name": "Performer",
+            "Confidence": 99.9683837890625,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Person"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Profession"
+                }
+            ]
+        },
+        {
+            "Name": "Person",
+            "Confidence": 99.9683837890625,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.2014579176902771,
+                        "Height": 0.2890787422657013,
+                        "Left": 0.5687586069107056,
+                        "Top": 0.7106753587722778
+                    },
+                    "Confidence": 98.48139953613281
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.15188616514205933,
+                        "Height": 0.3791191577911377,
+                        "Left": 0.3334698975086212,
+                        "Top": 0.6208800077438354
+                    },
+                    "Confidence": 94.61080932617188
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.14101074635982513,
+                        "Height": 0.6153020858764648,
+                        "Left": 0.13803048431873322,
+                        "Top": 0.3004912734031677
+                    },
+                    "Confidence": 94.4286117553711
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.09958283603191376,
+                        "Height": 0.3993329405784607,
+                        "Left": 0.22310160100460052,
+                        "Top": 0.4448881149291992
+                    },
+                    "Confidence": 93.35917663574219
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.149865984916687,
+                        "Height": 0.4016082286834717,
+                        "Left": 0.4843084216117859,
+                        "Top": 0.5983917713165283
+                    },
+                    "Confidence": 90.88243865966797
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.12485456466674805,
+                        "Height": 0.24568498134613037,
+                        "Left": 0.6154111623764038,
+                        "Top": 0.544640064239502
+                    },
+                    "Confidence": 87.26314544677734
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.0767277181148529,
+                        "Height": 0.15430785715579987,
+                        "Left": 0.4872142970561981,
+                        "Top": 0.09129047393798828
+                    },
+                    "Confidence": 87.09844207763672
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.19702297449111938,
+                        "Height": 0.22561681270599365,
+                        "Left": 0.7729710936546326,
+                        "Top": 0.7743831872940063
+                    },
+                    "Confidence": 83.68061065673828
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.11018967628479004,
+                        "Height": 0.2299959361553192,
+                        "Left": 0.7214701771736145,
+                        "Top": 0.48723068833351135
+                    },
+                    "Confidence": 81.44834899902344
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.11466570198535919,
+                        "Height": 0.381273478269577,
+                        "Left": 0.049998193979263306,
+                        "Top": 0.46892037987709045
+                    },
+                    "Confidence": 80.06501007080078
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.08780747652053833,
+                        "Height": 0.30323711037635803,
+                        "Left": 0.8102988004684448,
+                        "Top": 0.40749049186706543
+                    },
+                    "Confidence": 75.07123565673828
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.0837668776512146,
+                        "Height": 0.13962173461914062,
+                        "Left": 0.6206413507461548,
+                        "Top": 0.3036263585090637
+                    },
+                    "Confidence": 74.0741195678711
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.09141939878463745,
+                        "Height": 0.22536985576152802,
+                        "Left": 0.7687256932258606,
+                        "Top": 0.15532809495925903
+                    },
+                    "Confidence": 71.79766082763672
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.08085841685533524,
+                        "Height": 0.32006382942199707,
+                        "Left": 0.027031973004341125,
+                        "Top": 0.26787102222442627
+                    },
+                    "Confidence": 70.57232666015625
+                }
+            ],
+            "Parents": [],
+            "Aliases": [
+                {
+                    "Name": "Human"
+                }
+            ],
+            "Categories": [
+                {
+                    "Name": "Person Description"
+                }
+            ]
+        },
+        {
+            "Name": "Adult",
+            "Confidence": 98.48139953613281,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.2014579176902771,
+                        "Height": 0.2890787422657013,
+                        "Left": 0.5687586069107056,
+                        "Top": 0.7106753587722778
+                    },
+                    "Confidence": 98.48139953613281
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.15188616514205933,
+                        "Height": 0.3791191577911377,
+                        "Left": 0.3334698975086212,
+                        "Top": 0.6208800077438354
+                    },
+                    "Confidence": 94.61080932617188
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.14101074635982513,
+                        "Height": 0.6153020858764648,
+                        "Left": 0.13803048431873322,
+                        "Top": 0.3004912734031677
+                    },
+                    "Confidence": 94.4286117553711
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.149865984916687,
+                        "Height": 0.4016082286834717,
+                        "Left": 0.4843084216117859,
+                        "Top": 0.5983917713165283
+                    },
+                    "Confidence": 90.88243865966797
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.12485456466674805,
+                        "Height": 0.24568498134613037,
+                        "Left": 0.6154111623764038,
+                        "Top": 0.544640064239502
+                    },
+                    "Confidence": 87.26314544677734
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.19702297449111938,
+                        "Height": 0.22561681270599365,
+                        "Left": 0.7729710936546326,
+                        "Top": 0.7743831872940063
+                    },
+                    "Confidence": 83.68061065673828
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Person"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Person Description"
+                }
+            ]
+        },
+        {
+            "Name": "Male",
+            "Confidence": 98.48139953613281,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.2014579176902771,
+                        "Height": 0.2890787422657013,
+                        "Left": 0.5687586069107056,
+                        "Top": 0.7106753587722778
+                    },
+                    "Confidence": 98.48139953613281
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.15188616514205933,
+                        "Height": 0.3791191577911377,
+                        "Left": 0.3334698975086212,
+                        "Top": 0.6208800077438354
+                    },
+                    "Confidence": 94.61080932617188
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.14101074635982513,
+                        "Height": 0.6153020858764648,
+                        "Left": 0.13803048431873322,
+                        "Top": 0.3004912734031677
+                    },
+                    "Confidence": 94.4286117553711
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.149865984916687,
+                        "Height": 0.4016082286834717,
+                        "Left": 0.4843084216117859,
+                        "Top": 0.5983917713165283
+                    },
+                    "Confidence": 90.88243865966797
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.12485456466674805,
+                        "Height": 0.24568498134613037,
+                        "Left": 0.6154111623764038,
+                        "Top": 0.544640064239502
+                    },
+                    "Confidence": 87.26314544677734
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.19702297449111938,
+                        "Height": 0.22561681270599365,
+                        "Left": 0.7729710936546326,
+                        "Top": 0.7743831872940063
+                    },
+                    "Confidence": 83.68061065673828
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Person"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Person Description"
+                }
+            ]
+        },
+        {
+            "Name": "Man",
+            "Confidence": 98.48139953613281,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.2014579176902771,
+                        "Height": 0.2890787422657013,
+                        "Left": 0.5687586069107056,
+                        "Top": 0.7106753587722778
+                    },
+                    "Confidence": 98.48139953613281
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.15188616514205933,
+                        "Height": 0.3791191577911377,
+                        "Left": 0.3334698975086212,
+                        "Top": 0.6208800077438354
+                    },
+                    "Confidence": 94.61080932617188
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.14101074635982513,
+                        "Height": 0.6153020858764648,
+                        "Left": 0.13803048431873322,
+                        "Top": 0.3004912734031677
+                    },
+                    "Confidence": 94.4286117553711
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.149865984916687,
+                        "Height": 0.4016082286834717,
+                        "Left": 0.4843084216117859,
+                        "Top": 0.5983917713165283
+                    },
+                    "Confidence": 90.88243865966797
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.12485456466674805,
+                        "Height": 0.24568498134613037,
+                        "Left": 0.6154111623764038,
+                        "Top": 0.544640064239502
+                    },
+                    "Confidence": 87.26314544677734
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.19702297449111938,
+                        "Height": 0.22561681270599365,
+                        "Left": 0.7729710936546326,
+                        "Top": 0.7743831872940063
+                    },
+                    "Confidence": 83.68061065673828
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Adult"
+                },
+                {
+                    "Name": "Male"
+                },
+                {
+                    "Name": "Person"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Person Description"
+                }
+            ]
+        }
+    ],
+    "LabelModelVersion": "3.0",
+    "ResponseMetadata": {
+        "RequestId": "7fdf5162-98d0-4908-bf46-c0e648531a0d",
+        "HTTPStatusCode": 200,
+        "HTTPHeaders": {
+            "x-amzn-requestid": "7fdf5162-98d0-4908-bf46-c0e648531a0d",
+            "content-type": "application/x-amz-json-1.1",
+            "content-length": "6769",
+            "date": "Sun, 16 Mar 2025 18:02:53 GMT"
+        },
+        "RetryAttempts": 0
+    }
+}

@@ -1,0 +1,5 @@
+*.env
+.venv/
+.git/
+.idea/*
+.DS_Store

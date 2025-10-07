@@ -1,0 +1,49 @@
+sequenceDiagram
+  title Travel-Planner “Happy Path” – from the user’s point of view
+  participant U  as User (Browser / Mobile PWA)
+  participant FE as Frontend (S3 + CloudFront)
+  participant CG as Cognito (auth)
+  participant AP as API Gateway
+  participant RL as recommend_lambda
+  participant FL as flights_lambda
+  participant EL as events_lambda
+  participant DB as DynamoDB / RDS (cache)
+  participant AM as Amadeus API
+  participant TM as Ticketmaster API
+
+  %% page load & sign-in
+  U  ->> FE: Load landing page
+  FE ->> CG: (Optional) Sign-in / tokens
+  CG -->> U: JWT access token
+
+  %% search request
+  U  ->> FE: Enter origin, dates, budget, event prefs ➜ “Search”
+  FE ->> AP: POST /recommend (filters + JWT)
+
+  %% orchestration
+  AP ->> RL: Invoke Lambda
+  RL ->> FL: Parallel invoke (get flights)
+  RL ->> EL: Parallel invoke (get events)
+
+  %% flight branch
+  FL ->> DB: Read flight-cache for each destination
+  alt Cache miss
+    FL ->> AM: Search cheapest flights
+    AM -->> FL: Offers (JSON)
+    FL ->> DB: Put item (TTL cache)
+  end
+  FL -->> RL: Cheapest flight list
+
+  %% event branch
+  EL ->> DB: Read event-cache for destinations / dates
+  alt Cache miss or stale
+    EL ->> TM: Query events feed
+    TM -->> EL: Event list (JSON)
+    EL ->> DB: Upsert event items
+  end
+  EL -->> RL: Event list
+
+  %% aggregation
+  RL --> RL: Rank destinations (price ✚ event score)
+  RL -->> AP
+

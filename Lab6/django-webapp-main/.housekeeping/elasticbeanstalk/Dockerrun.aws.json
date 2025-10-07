@@ -1,0 +1,11 @@
+{
+  "AWSEBDockerrunVersion": "1",
+  "Image": {
+    "Name": "135533628045.dkr.ecr.us-east-1.amazonaws.com/django-webapp-docker-repo_2:v1.0.0"
+  },
+  "Ports": [
+    {
+      "ContainerPort": 8000
+    }
+  ]
+}

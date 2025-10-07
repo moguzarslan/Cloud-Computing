@@ -1,0 +1,28 @@
+services:
+  django:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mds-ccbda-l6g6-django
+    container_name: django
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_DEBUG=${DJANGO_DEBUG}
+      - DJANGO_ALLOWED_HOSTS=${DJANGO_ALLOWED_HOSTS}
+      - DJANGO_SECRET_KEY=${DJANGO_SECRET_KEY}
+      - DJANGO_LOGLEVEL=${DJANGO_LOGLEVEL}
+      - DATABASE=${DATABASE}
+      - DB_NAME=${DB_NAME}
+      - DB_USER=${DB_USER}
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - CCBDA_SIGNUP_TABLE=${CCBDA_SIGNUP_TABLE}
+      - AWS_REGION=${AWS_REGION}
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - AWS_SESSION_TOKEN=${AWS_SESSION_TOKEN}
+      - NEW_SIGNUP_TOPIC=${NEW_SIGNUP_TOPIC}
+      - AWS_S3_BUCKET_NAME=${AWS_S3_BUCKET_NAME}
+      - AWS_S3_LOGS_PREFIX=${AWS_S3_LOGS_PREFIX}

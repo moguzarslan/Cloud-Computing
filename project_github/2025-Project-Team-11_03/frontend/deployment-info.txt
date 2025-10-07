@@ -1,0 +1,4 @@
+Deployment completed at: Mon May 12 17:52:20 CEST 2025
+Frontend URL: http://travel-recommendations-frontend-1747065127.s3-website-us-east-1.amazonaws.com
+S3 Bucket: travel-recommendations-frontend-1747065127
+Region: us-east-1

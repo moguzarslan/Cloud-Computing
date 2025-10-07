@@ -1,0 +1,160 @@
+{
+  "city": "London",
+  "dates": {
+    "departure": "2025-06-01",
+    "return": "2025-06-05"
+  },
+  "flights": [
+    {
+      "origin": "BCN",
+      "destination": "LGW",
+      "price": "133.81",
+      "currency": "EUR",
+      "carrier": "UX",
+      "depart_date": "2025-06-01",
+      "return_date": "2025-06-05"
+    }
+  ],
+  "events": [
+    {
+      "name": "Field Music - 20th Anniversary",
+      "date": "2025-11-08",
+      "venue": "Islington Assembly Hall",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/field-music-20th-anniversary-london-08-11-2025/event/1F0062798E782A87"
+    },
+    {
+      "name": "Twang Music Foundation Presents: Slounge",
+      "date": "2025-06-05",
+      "venue": "New Cross Inn",
+      "category": "Music",
+      "url": "https://www.universe.com/events/twang-music-foundation-presents-slounge-tickets-XQPBJV?ref=ticketmaster"
+    },
+    {
+      "name": "Riley Green - Damn Country Music",
+      "date": "2025-09-10",
+      "venue": "O2 Forum Kentish Town",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/riley-green-damn-country-music-london-10-09-2025/event/3E00618B94A208E3"
+    },
+    {
+      "name": "The Music of Otis Redding",
+      "date": "2025-09-13",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/the-music-of-otis-redding-jazz-cafe-tickets/14212663?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Reuben James - Big People Music",
+      "date": "2025-10-24",
+      "venue": "Village Underground",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/reuben-james-big-people-music-london-24-10-2025/event/3500624C32309AF0"
+    },
+    {
+      "name": "Rock the Park Music Festival",
+      "date": "2025-07-08",
+      "venue": "Harris Park - ON",
+      "category": "Miscellaneous",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7fzav"
+    },
+    {
+      "name": "Rock the Park Music Festival",
+      "date": "2025-07-10",
+      "venue": "Harris Park - ON",
+      "category": "Miscellaneous",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7fzae"
+    },
+    {
+      "name": "The Music of Coldplay By Candlelight",
+      "date": "2025-05-20",
+      "venue": "Adelphi Theatre",
+      "category": "Arts & Theatre",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H2GC-the-music-of-coldplay-by-candlelight/#perf=1H2GC-2&date=2025-05-20&time=7.30PM"
+    },
+    {
+      "name": "Chaka | The Music of Chaka Khan",
+      "date": "2025-05-22",
+      "venue": "Boisdale, Canary Wharf",
+      "category": "Music",
+      "url": "https://www.universe.com/events/chaka-the-music-of-chaka-khan-tickets-LFDSVR?ref=ticketmaster"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-07-05",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280813?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-07-12",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280943?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Kew The Music Presents Alison Moyet",
+      "date": "2025-07-12",
+      "venue": "Kew Gardens",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/kew-the-music-presents-alison-moyet-london-12-07-2025/event/1F00614EBA291A1F"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-07-19",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280873?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-08-02",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280823?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-08-09",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280863?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-08-16",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280853?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-08-23",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280883?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Soul City: House Music Every Saturday",
+      "date": "2025-09-06",
+      "venue": "Jazz Cafe",
+      "category": "Music",
+      "url": "https://www.ticketweb.uk/event/soul-city-house-music-every-jazz-cafe-tickets/14280933?REFERRAL_ID=tmfeed"
+    },
+    {
+      "name": "Riley Green - Damn Country Music Tour",
+      "date": "2025-09-11",
+      "venue": "O2 Forum Kentish Town",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/riley-green-damn-country-music-tour-london-11-09-2025/event/3E006182318407CE"
+    },
+    {
+      "name": "Riley Green - Damn Country Music Tour",
+      "date": "2025-09-12",
+      "venue": "O2 Forum Kentish Town",
+      "category": "Music",
+      "url": "https://www.ticketmaster.co.uk/riley-green-damn-country-music-tour-london-12-09-2025/event/3E0061818B8F083D"
+    }
+  ]
+}

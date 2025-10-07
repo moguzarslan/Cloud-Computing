@@ -1,0 +1,10 @@
+{
+  "environmentUrl": "https://csl49792.apps.dynatrace.com/",
+  "app": {
+    "name": "dynatrace-demo-app",
+    "version": "0.0.0",
+    "description": "A starting project with routing, fetching data, and charting",
+    "id": "my.dynatrace.demo.app",
+    "scopes": [{ "name": "storage:logs:read", "comment": "default template" }, { "name": "storage:buckets:read", "comment": "default template" }]
+  }
+}

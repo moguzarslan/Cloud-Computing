@@ -1,0 +1,4 @@
+python-dotenv
+amadeus
+traceback-with-variables
+requests
